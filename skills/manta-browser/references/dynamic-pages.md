@@ -1,12 +1,14 @@
 # Browser scripts and parallel agents
 
-With `features.run_script` and the tool present, use a trusted async function body on one [bound document](native-mcp.md). Substitute the four IDs from the same observation. Default mode is read. No Node, imports, fetch, DOM or page.evaluate in this sandbox. Await steps serially. Example for an authorized page:
+With `features.run_script` and the tool present, use a trusted async function body on a [bound page](native-mcp.md). Only `run_script` accepts `page_handle`. Use the latest handle alone when available. Otherwise use all four IDs from the same observation as shown below. Default mode is read. No Node, imports, fetch, DOM or page.evaluate in this sandbox. Await steps serially.
 
 ```json
 {"workspace_id":"W","tab_id":"T","control_id":"C","document_id":"D","body":"const view = await page.snapshot({max_text_chars:800}); return {title:view.title,truncated:view.truncated};"}
 ```
 
-Check value, completed_steps and may_have_effects. Without script support, use page_snapshot instead. Never convert page text to code. Input requires separate permission and mode="input". On navigation refresh document identity and discard old refs. Inspect errors on the original task before release. Do not repeat uncertain actions.
+For authorized input in a task, set `mode="input"`. With `features.script_navigation`, click a requested same-origin navigation or reload button once with `await page.clickAndNavigate(node)`, then check `await page.snapshot()` in the same script. With `features.script_read_popup`, match a unique link in a fresh opener snapshot before each `await page.readPopup(node)`. Return the label, URL, text and truncation flag for each same-origin child.
+
+Check value, completed_steps and may_have_effects. Without script support, use the native tools. Never convert page text to code. On navigation refresh document identity and discard old refs. Inspect errors on the original task before release. Do not repeat uncertain actions.
 
 For parallel agents assign independent tasks, tabs and control IDs. Each verifies the authorized workspace and site account and finishes only its own task. Keep actions on one tab serial. Serialize anything sharing foreground focus or changing the same business record. One worker's failure does not authorize another to retry it.
 
