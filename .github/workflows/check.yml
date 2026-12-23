@@ -1,0 +1,23 @@
+name: Client checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  offline:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        node: [22, 24]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - run: npm test
+      - if: matrix.os == 'ubuntu-latest' && matrix.node == 22
+        run: npx --yes --package typescript@5.9.3 tsc --strict --noEmit --module NodeNext test/types.mts
