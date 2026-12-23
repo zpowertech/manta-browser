@@ -1,6 +1,13 @@
-# Manta Browser for agents
+<p align="center">
+  <a href="https://manta.0dwx.com/"><img src="assets/manta.png" alt="Manta" width="104" height="104"></a>
+</p>
+<h1 align="center">Manta Browser for agents</h1>
+
+<div align="center">
 
 [中文](README.zh-CN.md) · [Agent Skill](skills/manta-browser/SKILL.md) · [Connection help](skills/manta-browser/references/setup.md) · [Developer examples](docs/automation.md)
+
+</div>
 
 Let your AI client work in a workspace you choose in the **Manta desktop browser**. Read a page, compare tables or prepare a draft while keeping other sessions separate. The desktop app includes the local MCP server, stdio bridge and built-in guidance. Getting started requires no Node, terminal, Git or browser source.
 

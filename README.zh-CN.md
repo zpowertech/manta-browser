@@ -1,6 +1,13 @@
-# 让 AI 使用 Manta 浏览器
+<p align="center">
+  <a href="https://manta.0dwx.com/"><img src="assets/manta.png" alt="Manta" width="104" height="104"></a>
+</p>
+<h1 align="center">让 AI 使用 Manta 浏览器</h1>
+
+<div align="center">
 
 [English](README.md) · [Agent Skill](skills/manta-browser/SKILL.md) · [连接排障](skills/manta-browser/references/setup.md) · [开发示例](docs/automation.md)
+
+</div>
 
 在你指定的 Manta 工作区里，让 AI 读取网页、比较表格或准备草稿。桌面应用自带本机 MCP 服务、原生 stdio 桥接和内置操作指南。首次使用无需 Node、命令行、Git 或浏览器源码。
 
