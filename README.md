@@ -25,6 +25,6 @@ If you see **Transport closed** after an update or restart, reconnect the server
 
 - [Native tool recipes](skills/manta-browser/references/native-mcp.md) and [sandbox scripts](skills/manta-browser/references/dynamic-pages.md).
 - Optional [Node 22+ SDK and CLI](docs/automation.md), [parallel agents](examples/parallel.mjs) and [three offline drafts](examples/drafts.mjs).
-- [Compatibility and tests](CONTRIBUTING.md) and [licensing scope](NOTICE.md).
+- [Compatibility and tests](CONTRIBUTING.md) and [BSD-3-Clause](LICENSE) with [third-party notices](NOTICE.md).
 
 The browser and its services ship separately. Work only in approved accounts. Never paste credentials, private paths, task files or browser data into issues.

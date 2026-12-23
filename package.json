@@ -2,6 +2,7 @@
   "name": "@manta/workspace-automation",
   "version": "0.4.0",
   "private": true,
+  "license": "BSD-3-Clause",
   "type": "module",
   "engines": { "node": ">=22" },
   "bin": { "manta-automation": "./cli.mjs" },

@@ -25,6 +25,6 @@ Agent 请先读 [SKILL.md](skills/manta-browser/SKILL.md)。支持 Skill 的客�
 
 - [原生 MCP 工作流](skills/manta-browser/references/native-mcp.md)与[浏览器里的 run_script](skills/manta-browser/references/dynamic-pages.md)。
 - 可选的 [Node 22+ SDK、CLI 与版本兼容](docs/automation.md)、[并行 Agent](examples/parallel.mjs)、[三平台离线草稿](examples/drafts.mjs)。
-- [贡献和测试](CONTRIBUTING.md) · [许可范围](NOTICE.md)。
+- [贡献和测试](CONTRIBUTING.md) · [BSD-3-Clause 许可](LICENSE) · [归属与适用范围](NOTICE.md)。
 
 这里提供客户端和示例。桌面浏览器和服务单独分发。仅在用户授权的站点及账号操作，切勿把凭据、私人路径、任务文件或浏览数据提交到仓库或工单。
